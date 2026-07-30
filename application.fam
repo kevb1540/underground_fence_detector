@@ -1,0 +1,16 @@
+# For details & more options, see documentation/AppManifests.md in firmware repo
+
+App(
+    appid="underground_fence_detector",
+    name="App underground_fence_detector",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="underground_fence_detector_app",
+    stack_size=2 * 1024,
+    fap_category="To",
+    fap_version="0.1",
+    fap_icon="underground_fence_detector.png",
+    fap_description="A Flipper Zero PetSafe Underground Fence Detector",
+    fap_author="Kevin W. Brown",
+    fap_weburl="https://github.com/kevb1540/flipper_zero_petsafe_underground_fence_detector",
+    fap_icon_assets="images",
+)
